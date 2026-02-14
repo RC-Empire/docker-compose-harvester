@@ -1,0 +1,7 @@
+services:
+  harvester:
+    image: secsi/theharvester
+    volumes: 
+      - ./api-keys.yaml:/root/.theHarvester/api-keys.yaml:ro
+    restart: "no"
+

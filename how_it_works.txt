@@ -1,0 +1,27 @@
+How it works:
+
+Set up:
+1) need to download docker, docker-compose, and secsi/theharvester 
+download instructions:
+a) docker: https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository
+b) docker-compose: run the following commands:
+sudo apt-get update
+sudo apt-get install docker-compose-plugin
+sudo apt update
+c) secsi/theharvester: run the following command
+docker pull secsi/theharvester
+
+
+2) create a folder
+3) in the folder put the 2 files with the same name
+4) update the file path of the api-key.yaml file in the docker-compose.yaml file (try it with the written file path first, if it works then there is no need to update the file path)
+
+
+how to run:
+1) cd into the folder with the 2 yaml files created previously
+2) run the following command, and fill out the information in the angle brackets 
+docker-compose run --rm harvester -d <yourtarget.com> -l <# of results> -b <backend source>
+4) output should be displayed in the terminal 
+
+backed source examples:
+google, yahoo, all, bevigil 
